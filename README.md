@@ -52,6 +52,13 @@
   </a>
 </p>
 
+<h4>💻 Linux DE</h4>
+<p align="left">
+  <a href="https://builder.syvixor.com/">
+      <img src="https://skills.syvixor.com/api/icons?i=kdeplasma,gnome,xfce&perline=12&radius=45" alt="Skill Icons" />
+  </a>
+</p>
+
 <h4>🤖 LLM / IDE</h4>
 <p align="left">
   <a href="https://builder.syvixor.com/">
@@ -63,13 +70,6 @@
 <p align="left">
   <a href="https://builder.syvixor.com/">
       <img src="https://skills.syvixor.com/api/icons?i=adobe,adobephotoshop,adobemediaencoder,adobepremierepro,adobelightroom,adobelightroomclassic,adobeexpress,adobeacrobat,canva,capcut,microsoftoffice,microsoftword,microsoftexcel,microsoftpowerpoint,microsoftonenote,microsoftoutlook,microsoftforms,microsoft365copilot,googledrive,googledocs,googlesheets,googleslides,googleforms,scratch,letterboxd,proton,protonmail,protondrive,protonpass&perline=10&radius=45" alt="Skill Icons" />
-  </a>
-</p>
-
-<h4>🌍 Social media</h4>
-<p align="left">
-  <a href="https://builder.syvixor.com/">
-    <img src="https://skills.syvixor.com/api/icons?i=instagram,whatsapp,telegram,discord,x,tiktok,discordjs,reddit,youtube&perline=10&radius=45" alt="Skill Icons" />
   </a>
 </p>
 
