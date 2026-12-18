@@ -48,7 +48,7 @@
 <h4>📱 Platforms &amp; Tools</h4>
 <p align="left">
   <a href="https://builder.syvixor.com/">
-      <img src="https://skills.syvixor.com/api/icons?i=windows,linux,gentoo,fedora,cachyos,voidlinux,debian,ubuntu,ubuntuce,linuxmint,kalilinux,tailsos,burpsuite,veracrypt,virtualbox,android,apple,ios,git,github,gitbash,githubactions,githubpages,bash,powershell,balenaetcher,visualstudio,visualstudiocode,sublime,obsidian,notion,markdown,sqlite,cloudflare,resend,arduino,kotlin,torbrowser,brave,edge,googlechrome,chromium,safari,mullvadvpn,firefox,obs,audacity&perline=12&radius=45" alt="Skill Icons" />
+      <img src="https://skills.syvixor.com/api/icons?i=windows,linux,gentoo,fedora,cachyos,voidlinux,debian,ubuntu,ubuntuce,linuxmint,kalilinux,tailsos,burpsuite,veracrypt,virtualbox,android,apple,ios,git,github,gitbash,githubactions,githubpages,bash,powershell,balenaetcher,visualstudio,vscodium,visualstudiocode,sublime,obsidian,notion,markdown,sqlite,cloudflare,resend,arduino,kotlin,torbrowser,brave,edge,googlechrome,chromium,safari,mullvadvpn,firefox,obs,audacity&perline=12&radius=45" alt="Skill Icons" />
   </a>
 </p>
 
