@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "currently",
-  "message": "idle",
-  "color": "yellow"
+  "message": "offline",
+  "color": "lightgrey"
 }
