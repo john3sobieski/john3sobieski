@@ -8,9 +8,6 @@
   <a href="https://github.com/issues?q=is%3Aissue+author%3Ajohn3sobieski">
     <img src="https://img.shields.io/github/issues-search?query=author%3Ajohn3sobieski%20is%3Aissue&label=Issues&color=000000&style=flat" alt="Issues" />
   </a>
-  <a href="https://discord.com/users/661912805313871891">
-    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohn3sobieski%2Fjohn3sobieski%2Fmain%2Fprofile%2Fdiscord-status.json&style=flat&cacheSeconds=300" alt="Discord status" />
-  </a>
 </p>
 
 ## 📌 Radiant (Android / Dekstop)
