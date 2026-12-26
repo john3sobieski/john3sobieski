@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "currently",
-  "message": "dnd",
-  "color": "red"
+  "message": "idle",
+  "color": "yellow"
 }
